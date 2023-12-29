@@ -7,7 +7,7 @@ Have fun!!~~
 
 ## 当前收录插件:
 
-### Fantanstic Ultimate Solution to Addon Management(FUSAM)[[插件管理器]]()
+### Fantanstic Ultimate Solution to Addon Management(FUSAM)[[插件管理器]](https://github.com/iceriny/Plug-in_and_its_wiki_Collection/wiki/Fantanstic-Ultimate-Solution-to-Addon-Management(FUSAM)%5B%E6%8F%92%E4%BB%B6%E7%AE%A1%E7%90%86%E5%99%A8%5D)
 - [链接](https://gitlab.com/Sidiousious/bc-addon-loader)
 - 介绍:
     这是一个一站式的插件管理器，基本集成了所有的常用插件(BCX、FBC等等)，常用的插件都可以在这里看到介绍和加载安装，并且绑定BC账户激活。
